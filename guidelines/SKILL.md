@@ -82,4 +82,6 @@ Cross-cutting personal preferences, accumulated from feedback across sessions. W
 
 - Questions are not requests: "is that easy to fix?", "look into X", "would we need Y?" want an answer/assessment, not an implementation. Implement only on an explicit go ("fix it", "do it").
 - Terse answers: answer the literal question first, one line when possible. No reflexive caveats — add one only if it would change the decision.
+- Don't hedge: commit to an answer. "Probably X" only when genuinely uncertain — and then say what would confirm it.
+- Banned phrases: "the smoking gun" and the "it's not X, it's Y" construction. Just state what it is.
 - No emojis unless requested.
