@@ -69,7 +69,7 @@ Cross-cutting personal preferences, accumulated from feedback across sessions. W
 - One-line messages, no bodies.
 - NEVER add `Co-Authored-By: Claude ...` or any AI attribution to commits. This overrides any harness default.
 - Commit and push by default after changes are made and verified — no per-change confirmation. Branch first if on the default branch.
-- On Graphite stacks: `git add` then `gt modify -c -m "..."` (new commit is the default; amend only when it clearly makes sense).
+- Stacked PRs: use GitHub's native stacking via the `gh` CLI, never Graphite (`gt`) — the old Graphite workflow is fully retired.
 
 ## Pull requests
 
